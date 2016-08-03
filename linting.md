@@ -12,7 +12,7 @@ If you want AutoRest.exe to fail with an error code if any Warnings are found, u
 If you want to simply see that validation messages output, use `-CodeGenerator None` to suppress outputting code.
 
 ## Using linting in VS Code
-Download the VS Code extension
+Download the VS Code extension here: [https://github.com/Azure/openapi-lint-extension](https://github.com/Azure/openapi-lint-extension). The extension helps see each validation rule in-situ, as well as providing other useful quality-of-life features for writing OpenAPI specs.
 
 ## Current list of rules
 These pages describe each rule in detail and how to fix the issue. They also show the effect that each issue has on the generated code, to make it easier to understand the rational behind the rule.
