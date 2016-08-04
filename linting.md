@@ -33,3 +33,18 @@ These pages describe each rule in detail and how to fix the issue. They also sho
 
 ## Semantic Rules
 - [TypePropertyAsEnum](type-property-enum)
+- [ClientFlatteningAppliedCorrectly]
+- [ClientName&DiscriminatorValueNotSameAsPropertyName]
+- [ResourceModelHasLocationRequired]
+- [ResourceModelIsTaggedAzureResource]
+- [ListNListByResourceGroup]
+- [SubscriptionIdApiVersionGlobalParametersForClientProperty]
+- [ResourceGroupNameGlobalParameterWithParameterLocationExtension]
+- [LongRunningOperationShouldHaveTerminalSuccessStatusCodesInResponses]
+- [ApplyPageableExtensionwithNextLinkNullIfOperationReturnsSinglePage]
+- [DefineDefaultIfErrorResponseHasMorePropertiesThanCode&Message]
+- [VersioninSwaggerSpecMatchesApi-versionFolderInPath]
+- [SwaggerFolderPresentInPath]
+- [AllResourceLikeModelsInheritFromResource]
+- [CreateOrUpdate&UpdateDifferenceExplainedInDescription]
+- [EnsureUnitsSpecifiedInDescriptionForSizeLikeProperties]
