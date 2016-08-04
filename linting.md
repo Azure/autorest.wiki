@@ -30,3 +30,7 @@ These pages describe each rule in detail and how to fix the issue. They also sho
 - [ResponseRequired](response-required)
 - [ValidFormats](valid-formats)
 - [XmsPathsInPath](xms-paths-in-path)
+
+## Semantic Rules
+- [TypePropertyAsEnum]
+
