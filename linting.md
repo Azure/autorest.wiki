@@ -14,7 +14,7 @@ If you want to simply see that validation messages output, use `-CodeGenerator N
 ## Using linting in VS Code
 Download the VS Code extension here: [https://github.com/Azure/openapi-lint-extension](https://github.com/Azure/openapi-lint-extension). The extension helps see each validation rule in situ, as well as providing other useful quality-of-life features for writing OpenAPI specs.
 
-## Current list of rules
+## Current list of rules displayed by the VS Code extension
 These pages describe each rule in detail and how to fix the issue. They also show the effect that each issue has on the generated code, to make it easier to understand the rational behind the rule.
 - [AnonymousParameterTypes](anonymous-parameter-types)
 - [AvoidNestedProperties](avoid-nested-properties)
@@ -31,7 +31,7 @@ These pages describe each rule in detail and how to fix the issue. They also sho
 - [ValidFormats](valid-formats)
 - [XmsPathsInPath](xms-paths-in-path)
 
-## Semantic Rules
+## Semantic Rules (checked by hand by reviewers)
 - Type property as an enum
   If a Model Property has the name "type" in it or the name or description indicates that it is "some kind/type of" an artifact, then we must ensure that at least one of the following criterion is satisfied
     - is is possible to create an enum with the set of allowed values
