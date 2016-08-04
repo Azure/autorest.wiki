@@ -32,5 +32,4 @@ These pages describe each rule in detail and how to fix the issue. They also sho
 - [XmsPathsInPath](xms-paths-in-path)
 
 ## Semantic Rules
-- [TypePropertyAsEnum]
-
+- [TypePropertyAsEnum](type-property-enum)
