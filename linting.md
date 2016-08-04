@@ -48,3 +48,4 @@ These pages describe each rule in detail and how to fix the issue. They also sho
 - [AllResourceLikeModelsInheritFromResource]
 - [CreateOrUpdate&UpdateDifferenceExplainedInDescription]
 - [EnsureUnitsSpecifiedInDescriptionForSizeLikeProperties]
+- [LinkToMSDNRestApiDocsIfPossible]
