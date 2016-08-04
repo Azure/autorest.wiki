@@ -32,8 +32,14 @@ These pages describe each rule in detail and how to fix the issue. They also sho
 - [XmsPathsInPath](xms-paths-in-path)
 
 ## Semantic Rules
-- [TypePropertyAsEnum](type-property-enum)
-- [ClientFlatteningAppliedCorrectly]
+- Type property as an enum
+  If a Model Property has the name "type" in it or the name or description indicates that it is "some kind/type of" an artifact, then we must ensure that at least one of the following criterion is satisfied
+    - is is possible to create an enum with the set of allowed values
+    - if the above things is not possible then can the values be documented in the description
+    - if the set of allowed values is too large, then can the description point to a link or an MSDN doc that the customer can refer to. 
+- ClientFlattening applied correctly
+  It is very easy for anyone to get confused about where the "x-ms-client-flatten" extension needs to be applied. Following tips will help you decide:
+
 - [ClientName&DiscriminatorValueNotSameAsPropertyName]
 - [ResourceModelHasLocationRequired]
 - [ResourceModelIsTaggedAzureResource]
