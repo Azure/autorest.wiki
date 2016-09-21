@@ -4,6 +4,6 @@
 
 
 ## Things that interest the developers of AutoRest
-- The (Least Offensive Dependency Injection System) 
+- The [Least Offensive Dependency Injection System]
 
  
