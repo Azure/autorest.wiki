@@ -4,6 +4,6 @@
 
 
 ## Things that interest the developers of AutoRest
-- The [The Least Offensive Dependency Injection System](https://github.com/Azure/autorest/wiki/Least-Offensive-Dependency-Injection-System)
+- LODIS: The [Least Offensive Dependency Injection System](https://github.com/Azure/autorest/wiki/Least-Offensive-Dependency-Injection-System)
 
  
