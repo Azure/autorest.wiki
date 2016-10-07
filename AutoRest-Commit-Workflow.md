@@ -35,7 +35,7 @@ be published before commiting that code to `AutoRest/master`.
 
 AutoRest CI builds on the `master` branch will be changed to not pull the client
 runtime libraries from source control, but instead will pull public packages from
-the appropriate packgae repository.
+the appropriate package repository.
 
 ## When updates to client runtimes are required, but code needs to be checked in
 
