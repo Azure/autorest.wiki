@@ -1,5 +1,9 @@
 # Setting up for development on AutoRest.
 
+Expected time around 100 minutes to install.
+90 minutes for VS Community
+10 minutes for everything else 😭 
+
 ### Software Installed/operations:
 - Windows 10 Anniversary - (has PackageManagement, developer mode and supports WSL.)
 - JDK 8
