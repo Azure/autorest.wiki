@@ -41,8 +41,9 @@ Expected time around 100 minutes to install.
   Win-x , `cmd prompt (admin)` -- (ELEVATED!)
   start Powershell and run this command:
 
+> See the actual script at: https://github.com/Azure/autorest/blob/master/Tools/setup-developerworkstation.ps1 
+
 ``` powershell
-   # See the actual script at: https://github.com/Azure/autorest/blob/master/Tools/setup-developerworkstation.ps1 
    # download the install script and run it.
    iwr https://raw.githubusercontent.com/Azure/autorest/master/Tools/setup-developerworkstation.ps1 -OutFile c:\install-software.ps1 ; c:\install-software.ps1
 ```
