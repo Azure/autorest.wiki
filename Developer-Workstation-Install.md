@@ -314,6 +314,8 @@ X4XSQRjbgbMEHMUfpIBvFSDJ3gyICh3WZlXi/EjJKSZp4A==
     if( $answer -ne "[42]") {
         return write-error "Ruby devkit/gems not working?"
     }
+
+    gem install bundle
 }
 
 # install python 2.7 and 3.5
