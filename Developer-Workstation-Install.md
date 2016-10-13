@@ -25,7 +25,6 @@
 - Reboot
 
 ## Process
-- Install OS, add **local user** for builder ("AzureSDKAdmin"/"FindMe4TheRest1") 
 - Enable Developer Mode 
   In Cortana, search for `developer settings`
   click "Developer Mode", answer "yes"
