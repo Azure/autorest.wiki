@@ -18,6 +18,7 @@
 - Git (copies git to x86 program files too. )
 - allows java, node, ruby, go, glide thru the firewall.
 - vs community (full install) 
+  **NOTE**: If you want a different SKU of Visual Studio, install it first, before running this script!
 - disables strong name verification on assemblies
 - vs code
 - dotnet cli 
