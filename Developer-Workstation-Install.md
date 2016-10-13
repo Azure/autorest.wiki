@@ -444,6 +444,7 @@ if( !(get-command -ea 0 dotnet) ) {
     if( !(test-path -ea 0 "c:\tmp\dotnet-cli.exe" ) ) { return write-error "Unable to download dotnet-cli" }
     write-host -fore darkcyan "      Installing Dotnet-cli"
     C:\tmp\dotnet-cli.exe /install /passive /noreboot SKIP_VSU_CHECK=1
+    while( get-process dotnet-*  ) { write-host -NoNewline "." ; sleep 1 }
     ReloadPathFromRegistry
     if( !(get-command -ea 0 dotnet) ) { return write-error "No dotnet.exe in PATH." }
 }
