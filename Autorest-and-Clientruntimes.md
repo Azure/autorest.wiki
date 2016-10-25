@@ -1,9 +1,9 @@
 # AutoRest and ClientRuntimes
-Individual Clientruntimes were previously housed under src/client directory of the AutoRest repo. 
-They were then referenced locally by other AutoRest projects (the generators). Clientruntimes are now moved to their own repos.
+Individual clientruntimes were previously housed under src/client directory of the AutoRest repo. 
+They were then referenced locally by other AutoRest projects (the generators). clientruntimes are now moved to their own repos.
 Published packages from these repos are then referenced by dependent projects under AutoRest.
 
-The new workflow for making changes to Clientruntimes now involves the following:
+The new workflow for making changes to clientruntimes now involves the following:
 - Make changes to the clientruntime from its own repo 
 - Test these changes by locally publishing and consuming the packages under AutoRest, ensure the build and tests under AutoRest work as expected 
 - Merge changes to clientruntime repo and publish corresponding packages to their public feeds
@@ -16,7 +16,7 @@ This is to ensure latest packages do not affect the AutoRest nightly builds with
 
 
 
-Following is a list of the Clientruntimes referenced under AutoRest :
+Following is a list of the clientruntimes referenced under AutoRest :
 1. C#
     The C# clientruntime is located here 
     ```https://github.com/Azure/azure-sdk-for-net/tree/AutoRest/src/ClientRuntime```
