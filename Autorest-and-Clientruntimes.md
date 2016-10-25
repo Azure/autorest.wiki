@@ -18,13 +18,13 @@ This is to ensure latest packages do not affect the AutoRest nightly builds with
 
 Following is a list of the clientruntime libraries referenced under AutoRest :
 
-1. C# clientruntime is [located here] 
+1. **C#** [located here] 
     (https://github.com/Azure/azure-sdk-for-net/tree/AutoRest/src/ClientRuntime)
-    and referenced via [nuget feeds](https://www.nuget.org/packages/Microsoft.Rest.ClientRuntime/) by AutoRest
+    and referenced via [nuget feeds](https://www.nuget.org/packages/Microsoft.Rest.ClientRuntime/)
 
-2. Node clientruntime is [located here](https://github.com/Azure/azure-sdk-for-node/tree/master/runtime) and referenced via [npm feeds](https://www.npmjs.com/package/ms-rest) by AutoRest
+2. **Node** [located here](https://github.com/Azure/azure-sdk-for-node/tree/master/runtime) and referenced via [npm feeds](https://www.npmjs.com/package/ms-rest)
 
-3. Java clientruntime is currently unavailable as a package and hence needs to be built locally before being referenced by AutoRest. The code for Java clientruntime is located in [this repo](https://github.com/Azure/autorest-clientruntime-for-java).
+4. **Ruby** [located here](https://github.com/Azure/azure-sdk-for-ruby/tree/master/runtime) and referenced via [pypi feeds](https://pypi.python.org/pypi/msrest)
+
+3. **Java** clientruntime is currently unavailable as a package and hence needs to be built locally before being referenced by AutoRest. The code for Java clientruntime is located in [this repo](https://github.com/Azure/autorest-clientruntime-for-java).
     During the AutoRest build this gets cloned and built before being referenced
-
-4. Ruby clientruntime is [located here](https://github.com/Azure/azure-sdk-for-ruby/tree/master/runtime) and referenced via [pypi feeds](https://pypi.python.org/pypi/msrest) by AutoRest
