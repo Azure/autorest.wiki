@@ -16,18 +16,15 @@ This is to ensure latest packages do not affect the AutoRest nightly builds with
 
 
 
-Following is a list of the clientruntimes referenced under AutoRest :
-1. C#
-    The C# clientruntime is located here 
-    ```https://github.com/Azure/azure-sdk-for-net/tree/AutoRest/src/ClientRuntime```
-    and referenced via nuget feeds (```https://www.nuget.org/packages/Microsoft.Rest.ClientRuntime/```) by AutoRest
+Following is a list of the clientruntime libraries referenced under AutoRest :
 
-2. Node
-    The Node clientruntime is located here ```https://github.com/Azure/azure-sdk-for-node/tree/master/runtime``` and referenced via npm feeds (```https://www.npmjs.com/package/ms-rest```) by AutoRest
+1. C# clientruntime is [located here] 
+    (https://github.com/Azure/azure-sdk-for-net/tree/AutoRest/src/ClientRuntime)
+    and referenced via [nuget feeds](https://www.nuget.org/packages/Microsoft.Rest.ClientRuntime/) by AutoRest
 
-3. Java
-    Java clientruntime is currently unavailable as a package and hence needs to be built locally before being referenced by AutoRest. The code for Java clientruntime however is located in a different repo ```https://github.com/Azure/autorest-clientruntime-for-java```
+2. Node clientruntime is [located here](https://github.com/Azure/azure-sdk-for-node/tree/master/runtime) and referenced via [npm feeds](https://www.npmjs.com/package/ms-rest) by AutoRest
+
+3. Java clientruntime is currently unavailable as a package and hence needs to be built locally before being referenced by AutoRest. The code for Java clientruntime is located in [this repo](https://github.com/Azure/autorest-clientruntime-for-java).
     During the AutoRest build this gets cloned and built before being referenced
 
-4. Ruby
-    Ruby clientruntime is located here ```https://github.com/Azure/azure-sdk-for-ruby/tree/master/runtime``` and referenced via pypi feeds (```https://pypi.python.org/pypi/msrest```) by AutoRest
+4. Ruby clientruntime is [located here](https://github.com/Azure/azure-sdk-for-ruby/tree/master/runtime) and referenced via [pypi feeds](https://pypi.python.org/pypi/msrest) by AutoRest
