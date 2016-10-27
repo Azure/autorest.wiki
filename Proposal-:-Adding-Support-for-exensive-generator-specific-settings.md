@@ -14,10 +14,15 @@ to drive the execution.
 ##
 
 ``` yaml
-Generator: CSharp.Azure
 Namespace: MyApp.MyNameSpace
 Modeler : Swagger
 OutputFolder : Foo
-OpenApiSpecs:
+SpecFile: MySpec.json
+Generators: 
+  CSharp.Azure:
+    Namespace: System.MyApp.MyNameSpace  # override the default/global setting above.
+    
+  
+
 
 ```
