@@ -21,6 +21,8 @@ SpecFile: MySpec.json
 Generators: 
   CSharp.Azure:
     Namespace: System.MyApp.MyNameSpace  # override the default/global setting above.
+    OutputFolder : .\output\cs
+    
     
   
 
