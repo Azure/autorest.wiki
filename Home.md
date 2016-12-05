@@ -1,3 +1,8 @@
+# Wiki no longer maintained!
+Please refer to https://github.com/Azure/autorest/tree/master/docs for documentation.
+
+# 
+
 # Welcome to the autorest wiki!
 
 ## Things that interest users of AutoRest:
