@@ -63,7 +63,7 @@ Autorest Python does *not* create recursive packages. If your namespace is more 
 ## Modeler
 Allows to merge several Swagger files into one client. If you want to do that, you have to call with:
 ```
--m Composite
+-m CompositeSwagger
 ```
 And to give in input a file like this:
 ```json
