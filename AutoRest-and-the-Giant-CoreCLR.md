@@ -3,13 +3,14 @@ Greeting AutoRestarians!
 We’re *REALLY* close to being able to switch over to the new dotnet-cli tools build that targets building AutoRest for .Net Core 1.0 (instead of net451) 
 
 ### For Developers, this will require a few things: 
-**dotnet-cli** - Installing a very new version of the dotnet-cli toolset. You can find the latest binary drops here: https://github.com/dotnet/cli#installers-and-binaries 
-**VS2017** – If you want to use Visual Studio, you gotta jump to the very latest bits.  The VS2017 dogfood bootstrapper. https://aka.ms/vs/15/int.d15rel/vs_enterprise.exe   Don’t expect to use one of those public RC’s they are way too old.
-**VSCode** – Visual Studio Code is getting pretty awesome. If you want that, you’re going to need to be up to date (at least v1.9 ) and you must have the very latest version of the c# extension : https://github.com/OmniSharp/omnisharp-vscode/releases/tag/v1.7.0 
-**Nodejs** – recent events have required us moving to node **6.9.5 LTS.** https://nodejs.org/en/  Don’t make me come over there and upgrade you later.
+- **dotnet-cli** - Installing a very new version of the dotnet-cli toolset. You can find the latest binary drops here: https://github.com/dotnet/cli#installers-and-binaries 
+- **VS2017** – If you want to use Visual Studio, you gotta jump to the very latest bits.  The VS2017 dogfood bootstrapper. https://aka.ms/vs/15/int.d15rel/vs_enterprise.exe   Don’t expect to use one of those public RC’s they are way too old.
+- **VSCode** – Visual Studio Code is getting pretty awesome. If you want that, you’re going to need to be up to date (at least v1.9 ) and you must have the very latest version of the c# extension : https://github.com/OmniSharp/omnisharp-vscode/releases/tag/v1.7.0 
+- **Nodejs** – recent events have required us moving to node **6.9.5 LTS.** https://nodejs.org/en/  Don’t make me come over there and upgrade you later.
 
 # VERY IMPORTANT 
 If you have outstanding pull requests or code coming into the master branch, please get it reviewed and committed ASAP – I would like to freeze the master branch by EOD today so we can ensure the latest changes are pulled into the CoreCLR branch.
+
 Open PRs that are not merged by EOD THURSDAY will have to be closed and re-issued against the new master branch on Monday.
 
 ### Some interesting changes:
@@ -33,6 +34,7 @@ We’ve done a lot of work in the gulp build scripts. They are getting pretty da
 
 ### New Release and Installation process
 I’ve been tackling a bunch of our technical debt in the release and signing process. 
+
 The goal is to reduce the complexity of all of our Jenkins jobs down to 
 
 > `git clone`
@@ -47,6 +49,7 @@ The MyGet feed for ‘nightly’ builds will be deprecated (and new builds will 
 
 ### Development Changes
 The razor tool to compile `.cshtm`l files into `.cs` files is built as a dotnet-cli ‘Tool’ and is automatically called during the compile process – the `.cs `files show up in the intermediate `/obj/razor` folder now instead of next to the `.cshtml` file
+
 We’ve had to adapt a few things here and there to work in CoreCLR. Not terribly crazy changes, but some minor things (mostly around reflection and assembly handling)
 
 ### Git Repository Cleanup
