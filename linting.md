@@ -1,32 +1,10 @@
 # Linting
 
-There are a number of validation messages that AutoRest will output when deserializing the spec file.
+There are a number of rules that can be validated with AutoRest. The current set of rules is focused on Azure Resource Management (ARM) specs and its applicable rules.
 
-## Running linter (command line options)
-Simply run AutoRest.exe against your spec file. Any errors will be in the console output.
+## Running linter
+Run
+`autorest -CodeGenerator None -Input <path-to-spec>`
+if you'd like the output to be in Json format please use the following flag:
+`-JsonValidationMessages true`
 
-If you want to see any other messages (e.g. Warnings or Info messages), use the `-Verbose` flag.
-
-If you want AutoRest.exe to fail with an error code if any Warnings are found, use the `-ValidationLevel Warning` flag.
-
-If you want to simply see that validation messages output, use `-CodeGenerator None` to suppress outputting code.
-
-## Using linting in VS Code
-Download the VS Code extension here: [https://github.com/Azure/openapi-lint-extension](https://github.com/Azure/openapi-lint-extension). The extension helps see each validation rule in situ, as well as providing other useful quality-of-life features for writing OpenAPI specs.
-
-## Current list of rules displayed by the VS Code extension
-These pages describe each rule in detail and how to fix the issue. They also show the effect that each issue has on the generated code, to make it easier to understand the rational behind the rule.
-- [AnonymousParameterTypes](anonymous-parameter-types)
-- [AvoidNestedProperties](avoid-nested-properties)
-- [DefaultInEnum](default-in-enum)
-- [DescriptiveDescriptionRequired](descriptive-description-required)
-- [ModelTypeIncomplete](model-type-incomplete)
-- [NonEmptyClientName](non-empty-client-name)
-- [OperationDescriptionRequired](operation-description-required)
-- [OperationIdNounInVerb](operation-id-noun-in-verb)
-- [OperationIdSingleUnderscore](operation-id-single-underscore)
-- [ParameterDescriptionRequired](parameter-description-required)
-- [RequiredPropertiesMustExist](required-properties-must-exist)
-- [ResponseRequired](response-required)
-- [ValidFormats](valid-formats)
-- [XmsPathsInPath](xms-paths-in-path)
