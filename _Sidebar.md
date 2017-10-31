@@ -1,1 +1,1 @@
-- [Home (**Wiki discontinued**, please refer to main page's readme)](./)
+- [Home (**Wiki no longer maintained**, please refer to main page's readme)](./)
