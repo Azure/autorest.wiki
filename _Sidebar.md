@@ -1,2 +1,1 @@
-- [Home](./)
-  - [Linting](./linting)
+- [Home (Wiki discontinued, please refer to main page's readme)](./)
