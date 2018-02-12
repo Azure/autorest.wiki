@@ -1,1 +1,2 @@
-- [Home (**Wiki no longer maintained**, please refer to main page's readme)](./)
+- [How Do I...](./)
+- [How Do I... for ARM resources](./)
