@@ -1,6 +1,7 @@
 This page is where we collect FAQs and information "How Do I..." questions with AutoRest. 
 
 ## How Do...
+<hr>
 
 ### How do configuration files work with AutoRest?
 
