@@ -1,1 +1,1 @@
-### [How do `tags` work in AutoRest configuration files](https://github.com/Azure/autorest/wiki/How-do-these-tags-work-in-AutoRest-configuration-files%3F)
+#### [How do `tags` work in AutoRest configuration files](https://github.com/Azure/autorest/wiki/How-do-these-tags-work-in-AutoRest-configuration-files%3F)
