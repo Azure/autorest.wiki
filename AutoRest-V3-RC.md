@@ -48,7 +48,7 @@ In AutoRest v3, the pipeline has been drastically rebuilt, which allows support 
 - Model Deduplication and Subset reduction across multiple API versions
 - Azure Profile support (v3 generator required)
 
-
+<hr>
 
 If y'all can give it a shot and yell if something breaks, 
 
