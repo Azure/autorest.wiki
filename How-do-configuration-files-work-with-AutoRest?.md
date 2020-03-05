@@ -7,6 +7,6 @@ AutoRest uses **Literate Configuration** files, which are `Markdown` files with 
 <br> Configuration options and command line options are processed the same way, so any command line option that starts with double dash (ie, `--`) can also be expressed as a configuration option (just drop the double dash). 
 
 <br>See: 
-- general information about [literate files](https://github.com/Azure/autorest/tree/master/docs/proposals/generator-specific-settings) 
-- original docs about [literate configuration files](https://github.com/Azure/autorest/blob/master/docs/proposals/generator-specific-settings/literate-configuration.md)
-- plenty of examples of using [literate configuration files](https://github.com/Azure/autorest/tree/master/Samples)
+- General information about [literate files](https://github.com/Azure/autorest/blob/master/docs/user/literate-file-formats/configuration.md) 
+- More implementation details about [literate configuration files](https://github.com/Azure/autorest/blob/master/docs/user/literate-file-formats/openapi.md)
+- Plenty of examples of using [literate configuration files](https://github.com/Azure/autorest/tree/master/Samples)
