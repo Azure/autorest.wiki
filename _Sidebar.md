@@ -1,2 +1,0 @@
-- [How Do I...](./)
-- [How Do I... for ARM resources](./How-do-I...-for-ARM-Resources)
